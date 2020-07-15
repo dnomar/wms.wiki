@@ -1,4 +1,3 @@
-# SLI SYMPLEX 
 Api del wms Sli Symplex
 
 ## Contenido
