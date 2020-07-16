@@ -4,7 +4,7 @@ Api del wms Sli Symplex
 1. [Instalación](#)
 2. [Funcionamiento](#)
 3. [Versiones](#)
-4. [Agradecimientos](#)
+4. [Acknowledgment](#)
 
 
 ### Funcionamiento
